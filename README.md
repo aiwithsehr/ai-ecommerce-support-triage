@@ -1,4 +1,4 @@
-##AI E-Commerce Support Triage
+#AI E-Commerce Support Triage
 
 An n8n workflow that reads incoming customer support emails for an online store, works out what the customer needs, finds their order, and sends each case to the right place automatically.
 
